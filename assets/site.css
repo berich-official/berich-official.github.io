@@ -116,7 +116,8 @@ th { background: var(--accent-soft); }
 .product-shell,
 .product-hero-inner,
 .product-footer {
-  width: min(100% - 48px, 1120px);
+  width: calc(100% - 48px);
+  max-width: 1120px;
 }
 
 .home-header {
@@ -134,15 +135,19 @@ th { background: var(--accent-soft); }
   position: relative;
   min-height: min(780px, calc(100dvh - 68px));
   margin: 0 auto;
-  display: flex;
+  padding: 44px 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(280px, 340px);
+  gap: 80px;
   align-items: center;
 }
 
 .product-hero-copy {
   position: relative;
   z-index: 2;
-  width: min(56%, 590px);
-  padding: 72px 0 96px;
+  width: 100%;
+  max-width: 590px;
+  padding: 40px 0;
 }
 
 .product-kicker,
@@ -206,14 +211,15 @@ th { background: var(--accent-soft); }
 }
 
 .product-hero-screen {
-  position: absolute;
+  position: relative;
   z-index: 1;
-  width: min(47vw, 520px);
+  display: block;
+  width: 100%;
+  max-width: 340px;
   height: auto;
-  right: -20px;
-  top: 44px;
+  margin: 0 auto;
   border: 1px solid rgba(255, 255, 255, 0.16);
-  border-radius: 36px 36px 0 0;
+  border-radius: 30px;
   box-shadow: 0 30px 80px rgba(4, 24, 16, 0.34);
 }
 
@@ -450,16 +456,28 @@ th { background: var(--accent-soft); }
 }
 
 @media (max-width: 820px) {
-  .home-header,
-  .product-shell,
-  .product-hero-inner,
+  .home-header {
+    width: 100%;
+    max-width: none;
+    padding: 0 18px;
+  }
+
+  .product-shell {
+    width: 100%;
+    max-width: none;
+    padding-right: 18px;
+    padding-left: 18px;
+  }
+
   .product-footer {
-    width: min(100% - 36px, 1120px);
+    width: 100%;
+    max-width: none;
+    padding-right: 18px;
+    padding-left: 18px;
   }
 
   .home-header {
     min-height: 62px;
-    padding: 0;
     flex-direction: row;
     align-items: center;
   }
@@ -479,16 +497,24 @@ th { background: var(--accent-soft); }
 
   .product-hero,
   .product-hero-inner {
-    min-height: 720px;
+    min-height: 0;
   }
 
   .product-hero-inner {
-    align-items: flex-start;
+    width: 100%;
+    max-width: none;
+    margin: 0;
+    padding: 58px 18px 64px;
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    align-items: start;
   }
 
   .product-hero-copy {
     width: 100%;
-    padding: 64px 0 0;
+    max-width: 520px;
+    padding: 0;
   }
 
   .product-hero h1 {
@@ -502,10 +528,11 @@ th { background: var(--accent-soft); }
   }
 
   .product-hero-screen {
-    width: 280px;
-    right: -36px;
-    top: 390px;
-    border-radius: 26px 26px 0 0;
+    align-self: center;
+    width: min(100%, 280px);
+    max-width: 280px;
+    margin: 0 auto;
+    border-radius: 26px;
   }
 
   .summary-grid,
