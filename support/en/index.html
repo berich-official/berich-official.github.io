@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Support for Break Bread accounts, privacy, community, purchases, and app issues">
+  <title>Support · Break Bread</title>
+  <link rel="canonical" href="https://berich-official.github.io/support/en/">
+  <link rel="alternate" hreflang="ko" href="https://berich-official.github.io/support/ko/"><link rel="alternate" hreflang="en" href="https://berich-official.github.io/support/en/"><link rel="alternate" hreflang="es" href="https://berich-official.github.io/support/es/"><link rel="alternate" hreflang="pt-BR" href="https://berich-official.github.io/support/pt-br/"><link rel="alternate" hreflang="zh-Hans" href="https://berich-official.github.io/support/zh-hans/"><link rel="alternate" hreflang="id" href="https://berich-official.github.io/support/id/"><link rel="alternate" hreflang="de" href="https://berich-official.github.io/support/de/"><link rel="alternate" hreflang="x-default" href="https://berich-official.github.io/support/">
+  <link rel="stylesheet" href="/assets/site.css">
+</head>
+<body class="support-page">
+  <header class="site-header support-header">
+    <div class="header-inner">
+      <a class="brand" href="/">BB · Break Bread</a>
+      <div class="language-control">
+        <label for="support-language">Language</label>
+        <select id="support-language" aria-label="Language"><option value="ko">한국어</option><option value="en" selected>English</option><option value="es">Español</option><option value="pt-br">Português (Brasil)</option><option value="zh-hans">简体中文</option><option value="id">Bahasa Indonesia</option><option value="de">Deutsch</option></select>
+      </div>
+    </div>
+  </header>
+  <main class="support-document">
+    <section class="support-intro" aria-labelledby="support-title">
+      <p class="eyebrow">SUPPORT</p>
+      <h1 id="support-title">How can we help?</h1>
+      <p class="lede">Get help with your account, privacy, community safety, support purchases, or the app.</p>
+    </section>
+
+    <section class="support-section" aria-labelledby="self-service-title">
+      <div class="support-section-heading">
+        <h2 id="self-service-title">Handle it in the app</h2>
+        <p>Most account and privacy requests can be completed directly in Break Bread.</p>
+      </div>
+      <div class="support-rows">
+          <div class="support-row">
+            <span class="support-index">01</span>
+            <div><h3>Reset your password</h3><p>Choose Reset password on the sign-in screen.</p></div>
+          </div>
+          <div class="support-row">
+            <span class="support-index">02</span>
+            <div><h3>Privacy and AI records</h3><p>Go to Me &gt; Privacy and data to export your data, withdraw AI consent, or delete counsel history.</p></div>
+          </div>
+          <div class="support-row">
+            <span class="support-index">03</span>
+            <div><h3>Delete your account</h3><p>Go to Me &gt; Account and app settings &gt; Delete account.</p></div>
+          </div>
+          <div class="support-row">
+            <span class="support-index">04</span>
+            <div><h3>Reports and restrictions</h3><p>Use the More menu on a post to report or block a user. Email us below to appeal an account restriction.</p></div>
+          </div>
+          <div class="support-row">
+            <span class="support-index">05</span>
+            <div><h3>Support and purchases</h3><p>Go to Me &gt; Support Break Bread to restore purchases or open Apple subscription management.</p></div>
+          </div>
+      </div>
+    </section>
+
+    <section class="support-section support-contact-grid" aria-labelledby="contact-title">
+      <div>
+        <h2 id="contact-title">Before contacting us</h2>
+        <ul class="support-checklist"><li>Your app version and iOS version</li><li>The screen where the issue occurred and the approximate time</li><li>The error message or a screenshot with personal information hidden</li></ul>
+        <p class="support-warning">Do not include prayer or counsel content, passwords, verification codes, or payment information in your email.</p>
+      </div>
+      <div class="support-email">
+        <h2>Email support</h2>
+        <p>For account deletion or privacy-rights requests, contact us from the email address used for your account so we can verify ownership.</p>
+        <a class="action-link" data-support-email href="mailto:dd820@naver.com?subject=%5BBreak%20Bread%20Support%5D%20Request&amp;body=App%20version%3A%0AiOS%20version%3A%0AScreen%20where%20the%20issue%20occurred%3A%0ADetails%3A%0A">Email the support team</a>
+        <span class="support-address">dd820@naver.com</span>
+      </div>
+    </section>
+
+    <section class="support-urgent" aria-labelledby="urgent-title">
+      <h2 id="urgent-title">Urgent situations</h2>
+      <p>Break Bread is not an emergency service. If you or someone else is in immediate danger, contact local emergency services, a trusted person, or an appropriate crisis service now.</p>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner support-footer">
+      <span>© 2026 Break Bread team</span>
+      <nav aria-label="Legal"><a href="/privacy/">Privacy Policy</a><a href="/terms/">Terms of Service</a></nav>
+    </div>
+  </footer>
+  <script>
+    (() => {
+      const selector = document.getElementById('support-language');
+      selector.addEventListener('change', () => {
+        const locale = selector.value;
+        localStorage.setItem('bb-support-language', locale);
+        window.location.assign('/support/' + locale + '/' + window.location.search + window.location.hash);
+      });
+      localStorage.setItem('bb-support-language', 'en');
+
+      const query = new URLSearchParams(window.location.search);
+      if (query.get('type') === 'restriction-appeal') {
+        const link = document.querySelector('[data-support-email]');
+        const details = ['noticeId', 'scope']
+          .map((key) => query.get(key) ? key + ': ' + query.get(key) : null)
+          .filter(Boolean)
+          .join('\n');
+        const subject = '[Break Bread] Account restriction appeal';
+        link.href = 'mailto:dd820@naver.com?subject=' + encodeURIComponent(subject)
+          + '&body=' + encodeURIComponent(details + (details ? '\n\n' : '') + "App version:\niOS version:\nScreen where the issue occurred:\nDetails:\n");
+      }
+    })();
+  </script>
+</body>
+</html>

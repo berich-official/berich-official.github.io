@@ -587,3 +587,279 @@ th { background: var(--accent-soft); }
     flex-wrap: wrap;
   }
 }
+
+/* Multilingual support */
+.support-page {
+  min-height: 100dvh;
+  background: #f2f4f2;
+}
+
+.support-header .header-inner {
+  width: min(100% - 40px, 920px);
+}
+
+.language-control {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.language-control label {
+  color: var(--muted);
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.language-control select {
+  min-height: 40px;
+  max-width: 190px;
+  padding: 0 34px 0 12px;
+  border: 1px solid #c9d0cb;
+  border-radius: 6px;
+  color: var(--ink);
+  background: var(--surface);
+  font: inherit;
+  font-size: 14px;
+}
+
+.language-control select:focus-visible {
+  outline: 3px solid rgba(47, 102, 80, 0.2);
+  outline-offset: 2px;
+  border-color: var(--accent);
+}
+
+.support-document {
+  width: min(100% - 40px, 920px);
+  margin: 0 auto;
+  padding: 72px 0 88px;
+}
+
+.support-intro {
+  max-width: 690px;
+  padding-bottom: 58px;
+}
+
+.support-intro h1 {
+  max-width: 680px;
+  font-size: clamp(34px, 6vw, 54px);
+  line-height: 1.12;
+}
+
+.support-intro .lede {
+  margin-top: 18px;
+  font-size: 18px;
+}
+
+.support-section {
+  padding: 54px 0;
+  border-top: 1px solid var(--line);
+}
+
+.support-section-heading {
+  max-width: 620px;
+  margin-bottom: 30px;
+}
+
+.support-section h2,
+.support-urgent h2 {
+  margin: 0;
+  padding: 0;
+  font-size: 22px;
+}
+
+.support-section-heading p,
+.support-email > p,
+.support-urgent p {
+  margin-top: 10px;
+  color: var(--muted);
+}
+
+.support-rows {
+  border-top: 1px solid var(--line);
+}
+
+.support-row {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 16px;
+  padding: 20px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.support-index {
+  padding-top: 2px;
+  color: var(--accent);
+  font-size: 12px;
+  font-weight: 780;
+}
+
+.support-row h3 {
+  margin: 0;
+  font-size: 17px;
+}
+
+.support-row p {
+  max-width: 720px;
+  margin: 5px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+.support-contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(280px, 0.95fr);
+  gap: 72px;
+}
+
+.support-checklist {
+  margin-top: 22px;
+  padding-left: 20px;
+  color: var(--muted);
+}
+
+.support-warning {
+  margin: 26px 0 0;
+  padding: 16px 18px;
+  border-left: 3px solid var(--warm);
+  background: var(--surface);
+  color: var(--ink);
+  font-size: 14px;
+}
+
+.support-email {
+  align-self: start;
+  padding: 26px;
+  border: 1px solid #d7ddd8;
+  border-radius: 6px;
+  background: var(--surface);
+}
+
+.support-email .action-link {
+  width: 100%;
+  justify-content: center;
+  text-align: center;
+}
+
+.support-address {
+  display: block;
+  margin-top: 14px;
+  color: var(--muted);
+  font-size: 13px;
+  text-align: center;
+}
+
+.support-urgent {
+  padding: 32px 0 0;
+  border-top: 1px solid var(--line);
+}
+
+.support-urgent p {
+  max-width: 720px;
+}
+
+.support-footer {
+  width: min(100% - 40px, 920px);
+  display: flex;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.support-footer nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.support-footer a {
+  color: var(--muted);
+  text-decoration: none;
+}
+
+.support-gateway {
+  display: grid;
+  min-height: 100dvh;
+  place-items: center;
+}
+
+.language-gateway {
+  width: min(100% - 40px, 620px);
+  padding: 56px 0;
+}
+
+.language-gateway .eyebrow {
+  margin-top: 54px;
+}
+
+.language-list {
+  margin-top: 34px;
+  border-top: 1px solid var(--line);
+}
+
+.language-list a {
+  display: block;
+  padding: 14px 0;
+  border-bottom: 1px solid var(--line);
+  color: var(--ink);
+  font-weight: 680;
+  text-decoration: none;
+}
+
+.language-list a:hover,
+.language-list a:focus-visible {
+  color: var(--accent);
+}
+
+@media (max-width: 700px) {
+  .support-header .header-inner {
+    min-height: 62px;
+    padding: 10px 0;
+    flex-direction: row;
+    align-items: center;
+    gap: 14px;
+  }
+
+  .support-header .brand {
+    flex: 1;
+  }
+
+  .language-control label {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+  }
+
+  .language-control select {
+    max-width: 148px;
+  }
+
+  .support-document {
+    padding-top: 48px;
+  }
+
+  .support-intro {
+    padding-bottom: 42px;
+  }
+
+  .support-intro h1 {
+    font-size: 34px;
+  }
+
+  .support-section {
+    padding: 42px 0;
+  }
+
+  .support-contact-grid {
+    grid-template-columns: 1fr;
+    gap: 38px;
+  }
+
+  .support-email {
+    padding: 22px 20px;
+  }
+
+  .support-footer {
+    flex-direction: column;
+  }
+}
