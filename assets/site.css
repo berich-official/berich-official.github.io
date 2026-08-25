@@ -120,6 +120,7 @@ th { background: var(--accent-soft); }
 
 .legal-document h1 {
   max-width: 700px;
+  overflow-wrap: anywhere;
 }
 
 .legal-section {
