@@ -1,0 +1,237 @@
+{
+  "htmlLang": "en",
+  "label": "English",
+  "languageLabel": "Language",
+  "privacyLabel": "Privacy Policy",
+  "termsLabel": "Terms of Service",
+  "supportLabel": "Support",
+  "effectiveDateLabel": "Effective date",
+  "effectiveDate": "August 25, 2026",
+  "operatorLabel": "Service operator",
+  "operator": "Break Bread team",
+  "contactLabel": "Privacy and service inquiries",
+  "contact": "dd820@naver.com",
+  "privacy": {
+    "id": "privacy-2026-08-25",
+    "title": "Privacy Policy",
+    "description": "Break Bread Privacy Policy",
+    "lede": "Faith concerns, prayer requests, and community sharing may reveal sensitive information. Break Bread processes only what is needed to provide and protect the service, does not sell personal data, and does not use it for advertising tracking.",
+    "sections": [
+      {
+        "title": "1. Information we process",
+        "bullets": [
+          "Account information: email address, user ID, and sign-in provider details.",
+          "Profile information: anonymous display name, country or region, language, and optional church, role, introduction, and profile image.",
+          "User content: one-line records, community posts and comments, prayer requests, Prayer Companion letters, and saved counsel notes.",
+          "AI counsel information: faith-related concerns entered by the user, necessary recent conversation context, and AI responses.",
+          "Notification information: push token, delivery time, topic, and time zone.",
+          "Usage and diagnostics: allowlisted events such as onboarding completion, record saves, community activity, music playback, notification opens, and coarse error or performance categories. We do not place prayer, counsel, post, comment, raw error, or network-body text in these logs.",
+          "Purchase and support information: product identifier, purchase status, entitlement status, and expiration or refund state. Apple handles payment-card details; Break Bread does not receive them."
+        ]
+      },
+      {
+        "title": "2. Why we process information",
+        "bullets": [
+          "Create accounts, authenticate users, and maintain sessions.",
+          "Provide daily Scripture, personal records, archives, community, notifications, and Prayer Companion.",
+          "Generate AI counsel when the user has separately consented.",
+          "Verify, restore, and maintain support-purchase entitlements.",
+          "Prevent abuse, enforce community rules, handle reports and appeals, and protect service reliability.",
+          "Measure whether core features work and diagnose coarse errors and performance problems."
+        ],
+        "paragraphs": [
+          "Product and diagnostic events are not used for advertising, cross-service tracking, sale, or scoring a user's faith or spiritual condition."
+        ]
+      },
+      {
+        "title": "3. Sensitive information and consent",
+        "paragraphs": [
+          "Prayer, faith, health-adjacent concerns, relationships, and personal difficulties may reveal religious beliefs or other sensitive information. Required consent to this policy, the Terms, sensitive-data processing, and age eligibility is recorded with the document version and locale.",
+          "AI processing is optional and separately withdrawable. If enabled, the user's message and only the recent context needed for a response may be sent to the xAI API. Withdrawing AI consent deletes AI conversations and saved counsel notes while leaving other features available."
+        ]
+      },
+      {
+        "title": "4. Service providers",
+        "bullets": [
+          "Supabase, Inc.: authentication, Seoul-region database, Edge Functions, file storage, and backups.",
+          "Brevo: account-confirmation and password-reset email delivery.",
+          "xAI, LLC: AI counsel generation for users who opt in.",
+          "Expo: push-notification delivery.",
+          "RevenueCat, Inc.: support-purchase and subscription entitlement management.",
+          "Apple and Naver: sign-in, authentication, and Apple in-app purchase processing."
+        ]
+      },
+      {
+        "title": "5. Retention and automatic deletion",
+        "bullets": [
+          "Account and profile: until account deletion.",
+          "Saved records, prayer records, and counsel notes: until deleted by the user, related consent is withdrawn, or the account is deleted.",
+          "Unsaved AI conversations: 24 months after the last activity.",
+          "AI safety and request audit records: 12 months after creation.",
+          "Requests and responses sent to xAI: xAI states they are automatically deleted after 30 days.",
+          "Completed notification jobs, church-search operations logs, product events, and minimal diagnostics: 90 days.",
+          "Community posts and comments: while posted. On account deletion, only a tombstone needed for reply structure remains; author identifiers, titles, and content are removed.",
+          "Support transactions: the minimum record may be retained for periods required by law and by Apple or RevenueCat obligations."
+        ]
+      },
+      {
+        "title": "6. Account deletion",
+        "paragraphs": [
+          "Users can delete their account in Me > Account and app settings > Delete account. Authentication data, profile, push token, profile image, personal records, Prayer Companion history, and AI counsel records are deleted. Community content is anonymized as described above. If automatic disconnection from an external sign-in provider fails, the app explains how to revoke it in that provider's connected-app settings."
+        ]
+      },
+      {
+        "title": "7. Your choices and rights",
+        "paragraphs": [
+          "Users may request access, correction, deletion, portability, restriction, objection, and withdrawal of consent where applicable. Me > Privacy and data provides JSON export, AI-consent controls, blocked-user controls, region settings, and account deletion. Requests may also be sent from the email address associated with the account."
+        ]
+      },
+      {
+        "title": "8. Children",
+        "paragraphs": [
+          "Break Bread is for users aged 14 or older. Age eligibility is confirmed during onboarding."
+        ]
+      },
+      {
+        "title": "9. International processing",
+        "paragraphs": [
+          "The primary Supabase database is hosted in the Seoul region. To provide the service, encrypted data may be processed in the United States or other locations used by the providers listed below."
+        ],
+        "bullets": [
+          "Supabase: account, profile, content, and operational metadata for authentication, storage, functions, and backups; retained according to the periods above and the applicable DPA.",
+          "Brevo: email address and delivery data when confirmation or password-reset email is requested; retained as needed for delivery and security operations.",
+          "xAI: AI counsel input and necessary recent context when AI counsel is used; xAI states request and response data is deleted after 30 days.",
+          "RevenueCat: app user identifier, product, transaction, and entitlement state during purchase or restore; retained as required for transaction and contractual obligations.",
+          "Expo: push token, notification content, and delivery metadata when notifications are registered or sent; tokens remain until disabled or the account is deleted, and provider logs follow provider policy."
+        ],
+        "notice": "Users who do not consent to AI international processing cannot use AI counsel, but may continue using the rest of Break Bread."
+      },
+      {
+        "title": "10. EU, EEA, and United Kingdom users",
+        "paragraphs": [
+          "Users in these regions may have additional rights to access, correction, erasure, portability, restriction, objection, and complaint to a supervisory authority. Break Bread provides the same in-app data controls regardless of region and will honor mandatory local rights."
+        ]
+      },
+      {
+        "title": "11. Security",
+        "paragraphs": [
+          "Break Bread uses encrypted network transport, access controls, row-level database policies, limited server credentials, and deletion procedures. No internet service can guarantee absolute security; suspected incidents are investigated and affected users or authorities are notified when required."
+        ]
+      },
+      {
+        "title": "12. Changes and contact",
+        "paragraphs": [
+          "Material changes are published with a new version and effective date. When renewed consent is required, the app asks the user to review and accept the updated documents before continuing. Contact the service operator using the details below for privacy requests or questions."
+        ]
+      }
+    ]
+  },
+  "terms": {
+    "id": "terms-2026-08-25",
+    "title": "Terms of Service",
+    "description": "Break Bread Terms of Service",
+    "lede": "These Terms govern use of Break Bread's Scripture, records, AI counsel, anonymous community, Prayer Companion, music, notifications, and support-purchase features.",
+    "sections": [
+      {
+        "title": "1. Eligibility and acceptance",
+        "paragraphs": [
+          "You must be at least 14 years old and legally able to agree to these Terms. By creating an account or using Break Bread, you agree to these Terms and the Privacy Policy. If you do not agree, do not use the service."
+        ]
+      },
+      {
+        "title": "2. Accounts and security",
+        "paragraphs": [
+          "Provide accurate sign-in information, protect access to your account, and notify support of suspected unauthorized use. You are responsible for activity performed through your account unless applicable law provides otherwise. Accounts may not be sold, transferred, shared for abuse, or created to evade a restriction."
+        ]
+      },
+      {
+        "title": "3. The service",
+        "bullets": [
+          "Daily Scripture, one-line records, archives, and original background music.",
+          "AI-assisted faith reflection and saved counsel notes.",
+          "Anonymous community posts, comments, prayer reactions, and daily Scripture discussion.",
+          "Prayer Companion matching and time-limited prayer letters.",
+          "Notifications and optional support purchases."
+        ],
+        "paragraphs": [
+          "Features may vary by language, country, account state, safety requirements, and app version."
+        ]
+      },
+      {
+        "title": "4. AI counsel limitations",
+        "paragraphs": [
+          "AI counsel helps organize faith-related concerns and prayer direction. It may be inaccurate or incomplete and does not replace medical care, psychotherapy, legal advice, emergency response, or professional pastoral care. Do not rely on it for high-stakes decisions.",
+          "For self-harm, harm to others, violence, abuse, or another urgent crisis, contact local emergency services, a trusted person, guardian, or qualified professional immediately."
+        ]
+      },
+      {
+        "title": "5. Community rules",
+        "bullets": [
+          "Do not insult, threaten, harass, exploit, discriminate against, or impersonate another person.",
+          "Do not demand or expose personal information, contact details, private images, or confidential prayer and counsel content.",
+          "Do not use Prayer Companion for dating, meetings, grooming, solicitation, or off-platform contact pressure.",
+          "Do not use Scripture, faith, prayer, ministry, or pastoral authority to manipulate, coerce, shame, or exploit another person.",
+          "Do not encourage self-harm, violence, abuse, illegal conduct, fraud, spam, advertising, or malicious links.",
+          "Do not evade moderation, rate limits, account restrictions, or technical safeguards."
+        ]
+      },
+      {
+        "title": "6. Prayer Companion safety",
+        "paragraphs": [
+          "Prayer Companion is not a dating or open-chat service. Profile browsing, photos, contact exchange, unrestricted chat, and pressure for real-time replies are limited. Users are matched under the current language and availability rules and can report, block, or leave an unsafe interaction."
+        ]
+      },
+      {
+        "title": "7. User content",
+        "paragraphs": [
+          "You retain ownership of content you create. You grant Break Bread a limited, non-exclusive, worldwide license to host, store, reproduce, format, display, and transmit that content only as needed to operate, secure, moderate, and improve the service. This license ends when the content is deleted, except for temporary backups or anonymized records required by law or reply structure.",
+          "You must have the right to post your content. Do not upload material that violates another person's privacy, confidentiality, copyright, trademark, or other rights."
+        ]
+      },
+      {
+        "title": "8. Support purchases and subscriptions",
+        "paragraphs": [
+          "Support is optional. Monthly and annual plans renew automatically unless canceled through Apple at least 24 hours before the current period ends. Payment is charged to the Apple ID at confirmation, and renewal may be charged within 24 hours before the period ends. Prices, taxes, trial terms, and the exact renewal period appear on the App Store purchase screen.",
+          "One-time support does not renew and does not grant recurring Supporter access unless the purchase screen expressly says otherwise. Users can restore eligible purchases in the app and manage or cancel subscriptions in Apple subscription settings. Refunds and billing disputes are handled under Apple's policies and applicable law. Deleting the Break Bread account does not itself cancel an Apple subscription."
+        ]
+      },
+      {
+        "title": "9. Moderation, restrictions, and appeals",
+        "paragraphs": [
+          "Break Bread may remove content, limit a feature, suspend an account, or permanently ban use when reasonably necessary for safety, rule enforcement, legal compliance, fraud prevention, or service protection. The app displays the scope, reason category, duration, and appeal route for an active restriction when available.",
+          "A paid user remains responsible for canceling an Apple subscription. Access already paid for may be restricted when required for safety or law; refund eligibility remains governed by Apple and applicable law. Appeals may be submitted through the support page."
+        ]
+      },
+      {
+        "title": "10. Break Bread intellectual property",
+        "paragraphs": [
+          "The app, design, software, original music, branding, and service materials are owned by or licensed to the service operator. These Terms do not grant permission to copy, resell, reverse engineer, scrape, or commercially exploit them except where applicable law permits. Scripture text and third-party materials remain subject to their respective rights and notices."
+        ]
+      },
+      {
+        "title": "11. Service changes and availability",
+        "paragraphs": [
+          "Features may be changed, added, limited, or discontinued for product, safety, legal, or operational reasons. Planned maintenance and unexpected outages may interrupt access. We will provide reasonable notice when a change materially affects user rights or paid access, when practicable."
+        ]
+      },
+      {
+        "title": "12. Disclaimers and liability",
+        "paragraphs": [
+          "The service is provided on an as-available basis to the extent permitted by law. Break Bread does not guarantee uninterrupted service, a particular spiritual outcome, or the accuracy of user content or AI output. Nothing in these Terms excludes liability or consumer rights that cannot legally be excluded. To the extent permitted by law, the service operator is not liable for indirect or consequential losses arising from use of the service."
+        ]
+      },
+      {
+        "title": "13. Governing law and disputes",
+        "paragraphs": [
+          "These Terms are governed by the laws of the Republic of Korea, without removing mandatory protections available under the law of the user's residence. Before filing a formal claim, contact support so the issue can be reviewed. Jurisdiction follows applicable law, including mandatory consumer jurisdiction."
+        ]
+      },
+      {
+        "title": "14. Account deletion, changes, and contact",
+        "paragraphs": [
+          "Users may delete their account in the app. Personal records are deleted and community content is anonymized as described in the Privacy Policy. Material Terms changes are published with a new version and effective date, and renewed acceptance is requested when required. Contact the service operator using the details below."
+        ]
+      }
+    ]
+  }
+}

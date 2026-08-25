@@ -1,18 +1,39 @@
 <!doctype html>
-<html lang="ko">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="description" content="Break Bread 이용약관"><title>이용약관 · Break Bread</title><link rel="stylesheet" href="/assets/site.css"></head>
-<body>
-  <header class="site-header"><div class="header-inner"><a class="brand" href="/">BB · Break Bread</a><nav class="site-nav" aria-label="문서"><a href="/privacy/">개인정보</a><a href="/terms/" aria-current="page">이용약관</a><a href="/support/">지원</a></nav></div></header>
-  <main class="document">
-    <p class="eyebrow">Terms of service · terms-2026-08-01</p><h1>이용약관</h1><p class="lede">Break Bread는 매일의 말씀, 신앙 고민 정리, 익명 공동체와 기도 동행을 제공하는 앱입니다.</p><p class="meta">시행일: 2026년 8월 1일</p>
-    <h2>1. 서비스 내용</h2><ul><li>오늘의 말씀과 한 줄 기록</li><li>AI 상담 노트</li><li>익명 커뮤니티 글, 댓글, 기도 표시</li><li>기도 동행</li><li>저장 기록 보관함</li><li>알림과 후원 기능</li></ul>
-    <h2>2. AI 상담의 한계</h2><p>AI 상담은 신앙 고민을 정리하고 기도 방향을 돕기 위한 기능입니다. 의료, 심리치료, 법률, 긴급 구조 또는 전문 목회 상담을 대체하지 않습니다.</p><div class="notice">자해, 타해, 폭력, 학대 또는 긴급 위기 상황에서는 지역 응급기관, 보호자, 신뢰할 수 있는 사람이나 전문기관에 즉시 도움을 요청해야 합니다.</div>
-    <h2>3. 커뮤니티 규칙</h2><p>다음 행위를 해서는 안 됩니다.</p><ul><li>타인을 모욕, 위협 또는 괴롭히는 행위</li><li>개인정보, 연락처, 사진 등 식별 정보를 강요하거나 공유하는 행위</li><li>이성 교제나 만남을 목적으로 기도 동행을 악용하는 행위</li><li>성경, 신앙, 기도 또는 목회 권위를 이용해 타인을 조종하거나 압박하는 행위</li><li>자해, 타해, 폭력 또는 불법 행위를 조장하는 행위</li><li>광고, 스팸, 사기와 외부 링크 남용</li></ul><p>Break Bread는 위반 콘텐츠를 삭제하거나 계정 이용을 제한할 수 있습니다.</p>
-    <h2>4. 기도 동행 안전 원칙</h2><p>기도 동행은 데이트, 만남 또는 연락처 교환을 위한 기능이 아닙니다. 프로필 탐색, 사진·연락처 공유, 자유채팅과 실시간 대화 압박을 제한하며, 정해진 기간 동안 하루 한 번의 기도 편지를 중심으로 진행합니다.</p>
-    <h2>5. 후원과 결제</h2><p>기본적인 말씀, 기록, 커뮤니티 읽기·쓰기와 기도 동행 참여를 열어두는 것을 원칙으로 합니다. 후원은 더 깊은 상담, 기록의 지속성, 개인화, 우선 연결, 안전한 운영과 검수를 지속하기 위해 제공될 수 있습니다. 실제 상품, 가격, 갱신과 환불 조건은 구매 화면과 App Store 정책을 따릅니다.</p>
-    <h2>6. 계정 삭제</h2><p>사용자는 앱에서 계정을 삭제할 수 있습니다. 개인 정보와 상담 기록은 삭제되며 커뮤니티 글과 댓글은 답글 구조를 위한 삭제 표시 행만 남고 작성자와 작성 내용은 제거됩니다.</p>
-    <h2>7. 서비스 변경과 중단</h2><p>서비스 개선, 보안과 운영상 필요에 따라 기능을 변경하거나 일시 중단할 수 있습니다.</p>
-    <h2>8. 문의</h2><a class="action-link" href="/support/">지원 안내</a>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Break Bread Terms of Service">
+  <title>Terms of Service · Break Bread</title>
+  <link rel="alternate" hreflang="ko" href="https://berich-official.github.io/terms/ko/">
+  <link rel="alternate" hreflang="en" href="https://berich-official.github.io/terms/en/">
+  <link rel="alternate" hreflang="es" href="https://berich-official.github.io/terms/es/">
+  <link rel="alternate" hreflang="pt-BR" href="https://berich-official.github.io/terms/pt-br/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://berich-official.github.io/terms/zh-hans/">
+  <link rel="alternate" hreflang="id" href="https://berich-official.github.io/terms/id/">
+  <link rel="alternate" hreflang="de" href="https://berich-official.github.io/terms/de/">
+  <link rel="alternate" hreflang="x-default" href="https://berich-official.github.io/terms/">
+  <link rel="stylesheet" href="/assets/site.css">
+  <script>
+    (() => {
+      const supported = { ko: 'ko', en: 'en', es: 'es', pt: 'pt-br', zh: 'zh-hans', id: 'id', de: 'de' };
+      const queryLocale = new URLSearchParams(window.location.search).get('lang');
+      const direct = queryLocale ? supported[String(queryLocale).toLowerCase().split('-')[0]] : null;
+      const saved = localStorage.getItem('bb-public-language') || localStorage.getItem('bb-support-language');
+      const preferred = direct || saved || (navigator.languages || [navigator.language || 'en'])
+        .map((language) => supported[String(language).toLowerCase().split('-')[0]])
+        .find(Boolean) || 'en';
+      window.location.replace('/terms/' + preferred + '/' + window.location.search + window.location.hash);
+    })();
+  </script>
+</head>
+<body class="support-page support-gateway">
+  <main class="language-gateway">
+    <a class="brand" href="/">BB · Break Bread</a>
+    <p class="eyebrow">LEGAL</p>
+    <h1>Terms of Service</h1>
+    <p class="lede">Choose your language.</p>
+    <nav class="language-list" aria-label="Languages"><a href="/terms/ko/" data-locale="ko">한국어</a><a href="/terms/en/" data-locale="en">English</a><a href="/terms/es/" data-locale="es">Español</a><a href="/terms/pt-br/" data-locale="pt-br">Português (Brasil)</a><a href="/terms/zh-hans/" data-locale="zh-hans">简体中文</a><a href="/terms/id/" data-locale="id">Bahasa Indonesia</a><a href="/terms/de/" data-locale="de">Deutsch</a></nav>
   </main>
-  <footer class="site-footer"><div class="footer-inner">© 2026 Break Bread team</div></footer>
-</body></html>
+</body>
+</html>
