@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <meta name="apple-itunes-app" content="app-id=6799021632">
+  <title>BB - Break Bread · Prayer companion invite</title>
+  <style>
+    :root { color-scheme: light; }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0; min-height: 100vh; display: flex; align-items: center; justify-content: center;
+      background: #f4f1ea; color: #22302a;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Apple SD Gothic Neo", "PingFang SC", sans-serif;
+      padding: 24px;
+    }
+    main { width: 100%; max-width: 420px; background: #fffdf8; border-radius: 20px; padding: 32px 24px;
+      box-shadow: 0 8px 30px rgba(34, 48, 42, 0.08); text-align: center; }
+    .brand { font-size: 14px; letter-spacing: 0.04em; color: #4f6b5c; margin: 0 0 20px; font-weight: 600; }
+    h1 { font-size: 24px; line-height: 1.35; margin: 0 0 12px; }
+    p { font-size: 16px; line-height: 1.6; margin: 0 0 16px; color: #3d4a44; }
+    .code-label { font-size: 13px; color: #6b7a72; margin: 24px 0 6px; }
+    .code { font-size: 32px; font-weight: 700; letter-spacing: 0.18em; margin: 0 0 24px; font-variant-numeric: tabular-nums; }
+    .btn { display: block; width: 100%; padding: 15px 16px; border-radius: 14px; font-size: 17px; font-weight: 600;
+      text-decoration: none; margin: 0 0 12px; }
+    .primary { background: #2f5d46; color: #fff; }
+    .secondary { background: #e8efe9; color: #2f5d46; }
+    ol { text-align: left; padding-left: 20px; margin: 20px 0 0; color: #3d4a44; font-size: 15px; line-height: 1.6; }
+    .note { font-size: 13px; color: #6b7a72; margin-top: 20px; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="brand">BB · Break Bread</p>
+    <h1 data-i18n="title"></h1>
+    <p data-i18n="body"></p>
+    <div id="code-block">
+      <p class="code-label" data-i18n="codeLabel"></p>
+      <p class="code" id="code"></p>
+    </div>
+    <a class="btn primary" id="open-app" href="breakbread://invite" data-i18n="open"></a>
+    <a class="btn secondary" id="store" href="https://apps.apple.com/app/apple-store/id6799021632?pt=128135505&amp;ct=companion_invite&amp;mt=8" data-i18n="store"></a>
+    <ol>
+      <li data-i18n="step1"></li>
+      <li data-i18n="step2"></li>
+    </ol>
+    <p class="note" data-i18n="note"></p>
+  </main>
+  <script>
+    (function () {
+      var copy = {
+        en: {
+          title: "You're invited to pray together this week",
+          body: "A friend wants you as their prayer companion on BB for this week. You pray for each other for seven days. No contact details are shared.",
+          codeLabel: "Invite code",
+          open: "Open in BB",
+          store: "Get BB on the App Store",
+          step1: "Already have BB? Tap “Open in BB”.",
+          step2: "New to BB? Install it and sign up, then come back and tap the invite link again, or enter the code in the app.",
+          note: "This invite is valid for the current week only."
+        },
+        ko: {
+          title: "이번 주 함께 기도할 동역자로 초대받았어요",
+          body: "친구가 BB에서 이번 주 기도 동역자가 되어 달라고 초대했어요. 7일 동안 서로를 위해 기도하고, 연락처는 공유되지 않아요.",
+          codeLabel: "초대 코드",
+          open: "BB에서 열기",
+          store: "App Store에서 BB 받기",
+          step1: "BB가 이미 있다면 ‘BB에서 열기’를 눌러 주세요.",
+          step2: "BB가 처음이라면 설치하고 가입한 뒤, 초대 링크를 다시 누르거나 앱에서 코드를 입력해 주세요.",
+          note: "이 초대는 이번 주에만 유효해요."
+        },
+        es: {
+          title: "Te invitaron a orar juntos esta semana",
+          body: "Un amigo quiere que seas su compañero de oración en BB esta semana. Oran el uno por el otro durante siete días. No se comparten datos de contacto.",
+          codeLabel: "Código de invitación",
+          open: "Abrir en BB",
+          store: "Descargar BB en el App Store",
+          step1: "¿Ya tienes BB? Toca «Abrir en BB».",
+          step2: "¿Eres nuevo en BB? Instálala y regístrate; luego vuelve a tocar el enlace de invitación o escribe el código en la app.",
+          note: "Esta invitación solo es válida durante esta semana."
+        },
+        pt: {
+          title: "Você foi convidado para orar junto nesta semana",
+          body: "Um amigo quer que você seja o parceiro de oração dele no BB nesta semana. Vocês oram um pelo outro durante sete dias. Nenhum contato é compartilhado.",
+          codeLabel: "Código do convite",
+          open: "Abrir no BB",
+          store: "Baixar o BB na App Store",
+          step1: "Já tem o BB? Toque em “Abrir no BB”.",
+          step2: "É novo no BB? Instale e crie sua conta; depois toque no link do convite de novo ou digite o código no app.",
+          note: "Este convite vale apenas para esta semana."
+        },
+        de: {
+          title: "Sie sind eingeladen, diese Woche gemeinsam zu beten",
+          body: "Jemand möchte Sie diese Woche in BB als Gebetspartner haben. Sie beten sieben Tage lang füreinander. Kontaktdaten werden nicht geteilt.",
+          codeLabel: "Einladungscode",
+          open: "In BB öffnen",
+          store: "BB im App Store laden",
+          step1: "Sie haben BB bereits? Tippen Sie auf „In BB öffnen“.",
+          step2: "Neu bei BB? Installieren Sie die App und registrieren Sie sich. Tippen Sie danach erneut auf den Einladungslink oder geben Sie den Code in der App ein.",
+          note: "Diese Einladung gilt nur für die aktuelle Woche."
+        },
+        id: {
+          title: "Anda diundang berdoa bersama minggu ini",
+          body: "Seorang teman ingin Anda menjadi teman doanya di BB minggu ini. Anda saling mendoakan selama tujuh hari. Kontak tidak dibagikan.",
+          codeLabel: "Kode undangan",
+          open: "Buka di BB",
+          store: "Unduh BB di App Store",
+          step1: "Sudah punya BB? Ketuk “Buka di BB”.",
+          step2: "Baru di BB? Pasang dan daftar, lalu ketuk lagi tautan undangan atau masukkan kode di aplikasi.",
+          note: "Undangan ini hanya berlaku untuk minggu ini."
+        },
+        zh: {
+          title: "邀请您本周一起祷告",
+          body: "一位朋友邀请您本周在 BB 成为祷告同伴。七天里你们彼此代祷，不会分享联系方式。",
+          codeLabel: "邀请码",
+          open: "在 BB 中打开",
+          store: "在 App Store 获取 BB",
+          step1: "已经安装 BB？请点按“在 BB 中打开”。",
+          step2: "第一次使用 BB？请安装并注册，然后再次点按邀请链接，或在 App 中输入邀请码。",
+          note: "此邀请仅在本周有效。"
+        }
+      };
+
+      function pickLanguage() {
+        var langs = (navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || "en"]);
+        for (var i = 0; i < langs.length; i++) {
+          var l = String(langs[i]).toLowerCase();
+          if (l.indexOf("zh") === 0) return "zh";
+          var base = l.split("-")[0];
+          if (base === "in") base = "id";
+          if (copy[base]) return base;
+        }
+        return "en";
+      }
+
+      var lang = pickLanguage();
+      var text = copy[lang];
+      document.documentElement.lang = lang === "zh" ? "zh-Hans" : lang;
+      document.title = "BB - Break Bread · " + text.title;
+      var nodes = document.querySelectorAll("[data-i18n]");
+      for (var j = 0; j < nodes.length; j++) {
+        nodes[j].textContent = text[nodes[j].getAttribute("data-i18n")] || "";
+      }
+
+      var params = new URLSearchParams(window.location.search);
+      var code = (params.get("c") || "").toUpperCase().replace(/[^A-Z0-9]/g, "");
+      if (/^[A-HJ-NP-Z2-9]{6}$/.test(code)) {
+        document.getElementById("code").textContent = code;
+        document.getElementById("open-app").href = "breakbread://invite?c=" + code;
+      } else {
+        document.getElementById("code-block").className = "hidden";
+      }
+    })();
+  </script>
+</body>
+</html>

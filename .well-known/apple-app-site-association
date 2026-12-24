@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["A282WZNMUU.com.berich.breakbread"],
+        "components": [
+          { "/": "/invite/*", "comment": "Weekly prayer companion invite" },
+          { "/": "/invite", "comment": "Weekly prayer companion invite" }
+        ]
+      }
+    ]
+  }
+}
